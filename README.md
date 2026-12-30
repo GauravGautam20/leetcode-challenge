@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0015-3sum) |
 | [0128-longest-consecutive-sequence](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0128-longest-consecutive-sequence) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0217-contains-duplicate) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/GauravGautam20/leetcode-challenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Greedy
 |  |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0015-3sum) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Union-Find
 |  |
 | ------- |
