@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0128-longest-consecutive-sequence](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0217-contains-duplicate) |
+| [0424-longest-repeating-character-replacement](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0424-longest-repeating-character-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -66,8 +67,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0424-longest-repeating-character-replacement) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/GauravGautam20/leetcode-challenge/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
